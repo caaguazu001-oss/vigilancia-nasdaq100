@@ -251,6 +251,12 @@
         "estado": "ok",
         "hora": "10:57",
         "intentos": 0
+      },
+      "cierre": {
+        "alertas": 0,
+        "estado": "ok",
+        "hora": "17:03",
+        "intentos": 0
       }
     }
   }
