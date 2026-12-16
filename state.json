@@ -300,6 +300,12 @@
         "estado": "ok",
         "hora": "10:24",
         "intentos": 0
+      },
+      "cierre": {
+        "alertas": 0,
+        "estado": "ok",
+        "hora": "16:46",
+        "intentos": 0
       }
     }
   }
